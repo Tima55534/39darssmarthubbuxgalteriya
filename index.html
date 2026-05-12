@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balans Shakllantirish - 39 Dars</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #D2FF28;
+            --dark-bg: #111311;
+            --card-bg: #1B1E1C;
+            --text-white: #ffffff;
+            --text-muted: rgba(255, 255, 255, 0.7);
+        }
+
+        body {
+            background-color: var(--dark-bg) !important;
+            color: var(--text-white);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+            background-image: radial-gradient(circle at 10% 20%, rgba(210, 255, 40, 0.12) 0%, transparent 60%) !important;
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .slides-container {
+            width: 100vw;
+            height: 100vh;
+            max-width: 100%;
+            max-height: 100%;
+            aspect-ratio: auto;
+            border: none !important;
+            box-shadow: none !important;
+            margin: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        h2 {
+            font-size: 2.6rem !important;
+            color: var(--primary-green) !important;
+            display: inline-block;
+            border-bottom: 2px solid var(--primary-green) !important;
+            padding-bottom: 8px;
+            margin: 0;
+            font-weight: 800;
+        }
+
+        .highlight {
+            color: var(--primary-green);
+            font-weight: 700;
+        }
+
+        .glass-box {
+            background: var(--card-bg) !important;
+            border: 1px solid rgba(210, 255, 40, 0.12) !important;
+            border-radius: 16px !important;
+            padding: 35px 45px !important;
+            width: 100%;
+            max-width: 1050px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4) !important;
+        }
+
+        .calc-step {
+            background: #232623 !important;
+            border-left: 3px solid var(--primary-green) !important;
+            padding: 18px 22px !important;
+            margin-bottom: 16px;
+            border-radius: 8px !important;
+            font-size: 1.2rem !important;
+            line-height: 1.5;
+            text-align: left;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .calc-step-title {
+            font-size: 1.25rem;
+            color: var(--primary-green);
+            font-weight: 700;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .section-header {
+            font-size: 2.8rem !important;
+            font-weight: 800;
+            text-align: center;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        .topic-subheader {
+            font-size: 2.3rem !important;
+            font-weight: 700;
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .controls {
+            position: absolute !important;
+            bottom: 30px !important;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 10;
+        }
+
+        .control-btn {
+            background: #0f1310 !important;
+            border: 1.5px solid rgba(210, 255, 40, 0.4) !important;
+            color: var(--primary-green) !important;
+            width: 45px !important;
+            height: 45px !important;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .slide {
+            padding: 40px !important;
+            display: none;
+        }
+
+        .slide.active {
+            display: block;
+        }
+
+        .accent-red {
+            border-left: 3px solid #ff6b6b !important;
+        }
+
+        .accent-red .calc-step-title {
+            color: #ff6b6b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="slides-container">
+        <!-- Slide 1: Intro -->
+        <div class="slide active" id="slide-1">
+            <div class="section-header">6-BO'LIM: SOLIQLAR VA HISOBOTLAR</div>
+            <div class="section-header" style="font-size: 1.8rem !important; opacity: 0.8; margin-top: -10px;">39-dars
+            </div>
+            <h1 class="topic-subheader" style="line-height: 1.4; margin-top: 30px; font-size: 3.5rem !important;">
+                Balans shakllantirish
+            </h1>
+            <div style="text-align: center; margin-top: 40px;">
+                <p style="font-size: 1.6rem; color: var(--primary-green); margin: 15px 0;">✓ Balans maqsadi</p>
+                <p style="font-size: 1.6rem; color: var(--primary-green); margin: 15px 0;">✓ Aktiv (Mablag'lar) va uning
+                    turlari</p>
+                <p style="font-size: 1.6rem; color: var(--primary-green); margin: 15px 0;">✓ Passiv (Mablag' manbalari)
+                    va qarzlar</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Maqsad -->
+        <div class="slide" id="slide-2">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>🎯 1. Balans tuzishdan asosiy maqsad nima?</h2>
+            </div>
+            <div class="glass-box">
+                <p style="font-size: 1.25rem; margin-bottom: 25px; line-height: 1.6;">
+                    <strong>Balans</strong> — bu korxonaning ma'lum bir kundagi (odatda 1-yanvar holatiga) <span
+                        class="highlight">"moliyaviy rentgen surati"</span>. Uning maqsadlari:
+                </p>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">Likvidlilikni aniqlash:</span>
+                    Korxona o'z pullari va tovarlari bilan bugungi qisqa muddatli qarzlarini yopa oladimi?
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">Moliyaviy barqarorlik:</span>
+                    Biznes ko'proq o'z puliga (Kapital) ishlayaptimi yoki birovning puliga (Qarz)?
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">Debitor-Kreditor balansi:</span>
+                    Bizga kimlar qarz (pul qachon keladi) va biz kimdan qarzmiz (pul qachon chiqib ketadi)?
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Tuzilishi -->
+        <div class="slide" id="slide-3">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>📑 2. Balans satrlari va tuzilishi (1-son shakl)</h2>
+            </div>
+            <div class="glass-box" style="text-align: center; padding: 60px 45px !important;">
+                <p style="font-size: 1.6rem; margin-bottom: 25px; line-height: 1.6;">
+                    O'zbekiston buxgalteriya balansida har bir satrning maxsus uch xonali kodi (<span
+                        class="highlight">010, 140, 220</span> va hokazo) bo'ladi. Ular qat'iy ketma-ketlikda
+                    joylashadi.
+                </p>
+
+                <div style="display: flex; justify-content: center; gap: 30px; margin-top: 50px;">
+                    <div
+                        style="background: rgba(210, 255, 40, 0.1); border: 2px solid var(--primary-green); padding: 20px 40px; border-radius: 12px; font-size: 1.5rem; font-weight: bold;">
+                        AKTIV<br><span style="font-size: 1rem; font-weight: normal;">(Korxona nimaga ega)</span>
+                    </div>
+                    <div style="font-size: 3rem; color: var(--primary-green); display: flex; align-items: center;">=
+                    </div>
+                    <div
+                        style="background: rgba(255, 107, 107, 0.1); border: 2px solid #ff6b6b; color: #ff6b6b; padding: 20px 40px; border-radius: 12px; font-size: 1.5rem; font-weight: bold;">
+                        PASSIV<br><span style="font-size: 1rem; font-weight: normal; color: white;">(Bu mulklar qayerdan
+                            kelgan)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Aktiv - Uzoq muddatli -->
+        <div class="slide" id="slide-4">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 20px;">
+                <h2>🟢 AKTIV (Mablag'lar)</h2>
+            </div>
+            <div class="glass-box">
+                <h3 style="color: var(--primary-green); font-size: 1.4rem; margin-bottom: 15px;">I. Uzoq muddatli
+                    aktivlar (1 yildan ko'p xizmat qiladigan mulklar)</h3>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">010-012 satrlar: Asosiy vositalar</span>
+                    Bino, uskunalar, transportlar — qoldiq qiymatida.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">020-022 satrlar: Nomoddiy aktivlar</span>
+                    Litsenziyalar, brendlar, dasturlar.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">030-080 satrlar:</span>
+                    Uzoq muddatli investitsiyalar va ko'chmas mulklar.
+                </div>
+
+                <div class="calc-step"
+                    style="background: rgba(210, 255, 40, 0.1) !important; font-size: 1.4rem !important;">
+                    <span class="calc-step-title">130 satr: I-BO'LIM JAMI</span>
+                    Uzoq muddatli aktivlar yig'indisi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Aktiv - Aylanma -->
+        <div class="slide" id="slide-5">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 20px;">
+                <h2>🟢 Aylanma aktivlar</h2>
+            </div>
+            <div class="glass-box">
+                <h3 style="color: var(--primary-green); font-size: 1.4rem; margin-bottom: 15px;">II. Aylanma aktivlar (1
+                    yil ichida pulga aylanadigan mulklar)</h3>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">140-150 satrlar: Tovar-moddiy zaxiralari</span>
+                    Ombordagi xomashyo, tayyor mahsulotlar.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">210-220 satrlar: Debitorlik qarzlari</span>
+                    Xaridorlarning bizdan qarzi, xodimlarning qarzi, bo'naklar.
+                </div>
+
+                <div class="calc-step">
+                    <span class="calc-step-title">320-360 satrlar: Pul mablag'lari</span>
+                    Kassa, bankdagi hisob-raqamlar, valyuta hisoblari.
+                </div>
+
+                <div class="calc-step" style="background: rgba(210, 255, 40, 0.1) !important;">
+                    <span class="calc-step-title">390 satr: II-BO'LIM JAMI</span>
+                    Aylanma aktivlar yig'indisi.
+                </div>
+
+                <div class="calc-step"
+                    style="background: rgba(210, 255, 40, 0.2) !important; border-width: 5px !important; font-size: 1.4rem !important;">
+                    <span class="calc-step-title">🔥 400 satr: BALANS AKTIVI JAMI</span>
+                    (130-satr + 390-satr).
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Passiv - Kapital -->
+        <div class="slide" id="slide-6">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 20px;">
+                <h2 style="color: #ff6b6b !important; border-bottom-color: #ff6b6b !important;">🔴 PASSIV (Mablag'
+                    manbalari)</h2>
+            </div>
+            <div class="glass-box">
+                <h3 style="color: #ff6b6b; font-size: 1.4rem; margin-bottom: 15px;">I. Xususiy kapital manbalari
+                    (Egalarining puli)</h3>
+
+                <div class="calc-step accent-red">
+                    <span class="calc-step-title">410 satr: Ustav kapitali</span>
+                    Ta'sischilar tikkan boshlang'ich pul.
+                </div>
+
+                <div class="calc-step accent-red">
+                    <span class="calc-step-title">450 satr: Taqsimlanmagan foyda yoki qoplanmagan zarar</span>
+                    Yillar davomida to'plangan toza foyda.
+                </div>
+
+                <div class="calc-step accent-red"
+                    style="background: rgba(255, 107, 107, 0.1) !important; font-size: 1.4rem !important;">
+                    <span class="calc-step-title">480 satr: I-BO'LIM JAMI</span>
+                    Xususiy kapital yig'indisi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Passiv - Majburiyatlar -->
+        <div class="slide" id="slide-7">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 20px;">
+                <h2 style="color: #ff6b6b !important; border-bottom-color: #ff6b6b !important;">🔴 Majburiyatlar
+                    (Qarzlar)</h2>
+            </div>
+            <div class="glass-box">
+                <h3 style="color: #ff6b6b; font-size: 1.4rem; margin-bottom: 15px;">II. Majburiyatlar (Qarzlar)</h3>
+
+                <div class="calc-step accent-red">
+                    <span class="calc-step-title">490-590 satrlar: Uzoq muddatli majburiyatlar</span>
+                    1 yildan ortiq muddatga olingan bank kreditlari.
+                </div>
+
+                <div class="calc-step accent-red">
+                    <span class="calc-step-title">600-760 satrlar: Qisqa muddatli majburiyatlar</span>
+                    Yetkazib beruvchilarga kreditorlik qarzi, soliq va ish haqi bo'yicha qarzlar.
+                </div>
+
+                <div class="calc-step accent-red" style="background: rgba(255, 107, 107, 0.1) !important;">
+                    <span class="calc-step-title">770 satr: II-BO'LIM JAMI</span>
+                    Barcha majburiyatlar yig'indisi.
+                </div>
+
+                <div class="calc-step accent-red"
+                    style="background: rgba(255, 107, 107, 0.2) !important; border-width: 5px !important; font-size: 1.4rem !important;">
+                    <span class="calc-step-title">🔥 780 satr: BALANS PASSIVI JAMI</span>
+                    (480-satr + 770-satr).
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Natijalar -->
+        <div class="slide" id="slide-8">
+            <div class="title-wrapper" style="text-align: center; margin-bottom: 30px;">
+                <h2>39-darsdan olingan natijalar</h2>
+            </div>
+            <div class="glass-box">
+                <div class="calc-step">
+                    <span class="calc-step-title">1. Balansning mohiyati:</span>
+                    Balansning korxona uchun moliyaviy holat ko'zgusi ekanligi, va uning qanday maqsadda tuzilishi
+                    o'rganildi.
+                </div>
+                <div class="calc-step">
+                    <span class="calc-step-title">2. Aktiv bo'limlari:</span>
+                    Aktivning uzoq muddatli va aylanma mablag'lar qismlari, ularning turlari va mos satr kodlari bilan
+                    (400-satrgacha) tanishildi.
+                </div>
+                <div class="calc-step">
+                    <span class="calc-step-title">3. Passiv va Balans tengligi:</span>
+                    Passivning Xususiy kapital va Majburiyatlar qismlarining tahlili o'rganildi, hamda <strong>Aktiv
+                        (400 satr) = Passiv (780 satr)</strong> tengligi qoidasi tushuntirildi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Yakun -->
+        <div class="slide" id="slide-9">
+            <h1
+                style="text-align: center; line-height: 1.3; font-size: 3.5rem; letter-spacing: -1px; margin-top: 100px;">
+                O'SISHDAN<br>
+                <span style="color: var(--primary-green);">TO'XTAMANG!</span>
+                🚀
+            </h1>
+            <p
+                style="font-size: 1.3rem; color: var(--primary-green); margin-top: 25px; opacity: 0.6; text-align: center;">
+                BILIMLARNI MUKAMMAL O'ZLASHTIRING</p>
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="controls">
+        <div class="control-btn" onclick="prevSlide()">❮</div>
+        <div class="control-btn" onclick="nextSlide()">❯</div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+            updateProgressBar();
+        }
+
+        function nextSlide() {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        }
+
+        function updateProgressBar() {
+            const progressBar = document.getElementById('progressBar');
+            if (progressBar) {
+                const progress = ((currentSlide + 1) / slides.length) * 100;
+                progressBar.style.width = progress + '%';
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'Space') nextSlide();
+            if (e.key === 'ArrowLeft') prevSlide();
+        });
+    </script>
+</body>
+
+</html>
